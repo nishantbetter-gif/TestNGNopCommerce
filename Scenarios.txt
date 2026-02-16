@@ -1,0 +1,212 @@
+✅ nopCommerce – Frontend Automation Test Scenarios (Local Machine Friendly)
+1. Home Page Scenarios
+
+	Verify home page loads successfully
+
+	Verify store logo visibility
+
+	Verify header menu links (Home, New products, Search)
+
+	Verify footer links (About us, Contact us, Privacy policy)
+
+	Verify featured products are displayed
+
+	Verify currency selector (if enabled)
+
+	Verify language selector (if enabled)
+
+2. User Registration (Frontend Only)
+
+	Register user with valid mandatory fields
+
+	Register user with all fields
+
+	Register with existing email
+
+	Register with invalid email format
+
+	Password and confirm password mismatch validation
+
+	Mandatory field validation messages
+
+	Successful registration confirmation message
+
+	Verify user is auto-logged in after registration
+
+	Logout after registration
+
+3. User Login & Logout
+
+	Login with valid credentials
+
+	Login with invalid password
+
+	Login with invalid email
+
+	Login with blank fields
+
+	Verify error message text
+
+	Remember Me checkbox functionality
+
+	Logout functionality
+
+	Verify session ends after logout
+
+	Access account page after logout (should redirect to login)
+
+4. Forgot Password
+
+	Forgot password with registered email
+
+	Forgot password with unregistered email
+
+	Forgot password with invalid email format
+
+	Verify success/error message display
+
+5. Product Listing & Navigation
+
+	Navigate to product category
+
+	Verify product list is displayed
+
+	Verify product name, price, image visibility
+
+	Click product from listing page
+
+	Verify product detail page opens
+
+	Verify breadcrumb navigation
+
+6. Product Search
+
+	Search product using full name
+
+	Search product using partial name
+
+	Search product using lowercase/uppercase
+
+	Search with invalid keyword
+
+	Search with empty keyword
+
+Verify “No products found” message
+
+7. Product Details Page
+
+	Verify product title, price, description
+
+	Verify product image gallery
+
+	Verify quantity selector
+
+	Verify Add to Cart button enabled
+
+	Verify product SKU (if visible)
+
+	Verify availability message
+
+8. Cart Functionality (CORE E-Commerce FLOW 🔥)
+
+	Add single product to cart
+
+	Add multiple products to cart
+
+	Update product quantity in cart
+
+	Remove product from cart
+
+	Verify cart subtotal calculation
+
+	Verify total price updates correctly
+
+	Verify empty cart message
+
+9. Wishlist (Frontend Only)
+
+	Add product to wishlist
+
+	View wishlist page
+
+	Remove product from wishlist
+
+	Move wishlist item to cart
+
+	Wishlist persistence after logout/login
+
+10. Checkout (Frontend Flow)
+
+	Checkout as registered user
+
+	Checkout as guest (if enabled)
+
+	Address entry validation
+
+	Mandatory field validation on checkout
+
+	Shipping method selection
+
+	Payment method selection (no payment gateway dependency)
+
+	Order confirmation page validation
+
+	Verify order success message
+
+11. Order History (User Account)
+
+	Navigate to My Account
+
+	View order history
+
+	View order details
+
+	Verify order number, date, total
+
+	Verify order status displayed
+
+	Logout and re-login → verify order persists
+
+12. User Account Management
+
+	Update personal details
+
+	Update email address
+
+	Change password
+
+	Login with new password
+
+	Add new address
+
+	Edit existing address
+
+	Delete address
+
+13. Negative & Validation Scenarios (Very Important for Interviews)
+
+	Direct access to checkout without login
+
+	Access order history without login
+
+	Refresh page during checkout
+
+	Browser back button during checkout
+
+	Invalid characters in input fields
+
+	Max length validation for text fields
+
+14. UI & Usability Checks
+
+	Button enable/disable behavior
+
+	Placeholder text validation
+
+	Error message alignment
+
+	Page refresh behavior
+
+	Broken link validation (frontend pages only)
+
+	Responsive layout basic checks
